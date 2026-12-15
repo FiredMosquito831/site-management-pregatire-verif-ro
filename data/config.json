@@ -1,0 +1,27 @@
+{
+  "title": "Management Prep Quiz",
+  "subtitle": "Created by Alexandru Amadeus",
+  "displayOrder": [
+    "management"
+  ],
+  "defaultSet": "management",
+  "sets": {
+    "management": {
+      "id": "management",
+      "displayName": "Management (banca completă)",
+      "shortName": "MG",
+      "icon": "ph-briefcase",
+      "colorClass": "blue",
+      "dataFile": "sets/management.json",
+      "englishDataFile": "sets_en/management.json",
+      "chapters": null,
+      "presets": [
+        10,
+        20,
+        40,
+        "all"
+      ],
+      "defaultCount": 40
+    }
+  }
+}

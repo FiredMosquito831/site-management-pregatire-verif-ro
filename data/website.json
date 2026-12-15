@@ -1,0 +1,14 @@
+{
+  "title": "Management Prep Quiz",
+  "subtitle": "Created by Alexandru Amadeus",
+  "description": "Management preparation platform. Simulates the exam with 7 learning units.",
+  "author": "FiredMosquito831",
+  "links": {
+    "github": "#",
+    "website": "#"
+  },
+  "branding": {
+    "primaryColor": "blue",
+    "logo": null
+  }
+}
